@@ -1,0 +1,7 @@
+==== Secure File Monitoring Report ====
+
+Total Events: 18
+Total Alerts: 3
+Tampering Events: 1
+
+Check logs/activity.log and logs/alerts.log for details.

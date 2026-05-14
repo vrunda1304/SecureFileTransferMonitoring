@@ -1,0 +1,18 @@
+2026-05-02 14:50:02.596693 | CREATED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/salary.txt
+2026-05-02 14:50:02.598442 | MODIFIED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder
+2026-05-02 14:50:02.598648 | MODIFIED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/salary.txt
+2026-05-02 14:50:22.581560 | DELETED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/salary.txt
+2026-05-02 14:50:22.581779 | MODIFIED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder
+2026-05-02 15:41:26.986769 | CREATED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/confidential.pdf
+2026-05-02 15:41:26.987165 | HASH | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/confidential.pdf | SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-05-02 15:41:26.987448 | MODIFIED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/confidential.pdf
+2026-05-02 15:41:56.071489 | DELETED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/confidential.pdf
+2026-05-02 15:42:21.671718 | CREATED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/test.txt
+2026-05-02 15:42:21.672267 | HASH | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/test.txt | SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-05-02 15:42:21.672524 | MODIFIED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/test.txt
+2026-05-02 15:43:02.908068 | DELETED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/test.txt
+2026-05-02 15:45:54.383406 | CREATED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/confidential.txt
+2026-05-02 15:45:54.383951 | HASH | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/confidential.txt | SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-05-02 15:45:54.889260 | MODIFIED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/confidential.txt
+2026-05-02 15:45:54.890206 | HASH UPDATED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/confidential.txt | SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-05-02 15:47:28.974643 | DELETED | /Users/VRUNDA/SecureFileTransferMonitor/monitored_folder/confidential.txt
